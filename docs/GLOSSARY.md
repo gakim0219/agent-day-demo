@@ -10,3 +10,6 @@
 | 공급사 품질 | 배치로 받은 원본 품질 값. 단위 미확인 | `SupplierQuality` (원본), `supplier_quality` (DB) |
 | 납기 지연 | 배치로 받은 원본 지연 값. 단위 미확인 | `DeliveryDelay` (원본), `delivery_delay` (DB) |
 | 공급사 개선 요청 | 배치에 남기는 수정 가능한 요청 한 건. CAPA와 별개 | `supplier_improvement_requests` |
+| 다운타임 비율 | 배치별 설비 정지 비율(%). 시간으로 환산하지 않음 | `DowntimePercentage` (원본), `downtime_percentage` (DB) |
+| 안전사고 건수 | 배치에 기록된 안전사고 수(건) | `SafetyIncidents` (원본), `safety_incidents` (DB) |
+| 설비 점검 티켓 | 배치에 남기는 수정 가능한 점검 내용 한 건. CAPA 및 공급사 개선 요청과 별개 | `equipment_inspection_tickets` (예정) |
