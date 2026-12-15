@@ -1,5 +1,6 @@
 import { Badge } from '@repo/ui/badge';
 import { Card, CardContent } from '@repo/ui/card';
+import { Link } from '@repo/ui/link';
 
 import { pool } from '@/lib/db';
 import { getBatchPage } from '@/lib/production-batches';
@@ -38,6 +39,7 @@ export default async function HomePage({ searchParams }: {
         <Badge variant="outline">제조 품질 · 시제품</Badge>
         <h1 className="text-3xl sm:text-4xl">생산 품질 대시보드</h1>
         <p className="text-sm text-muted-foreground">품질 현황을 확인하고, 문제가 있는 배치에 시정조치(CAPA)를 남기세요.</p>
+        <Link href="/supplier-scorecard">공급사 품질·납기 스코어카드</Link>
       </header>
       {criteria ? (
         <>

@@ -1,16 +1,15 @@
 import { z } from 'zod';
 
 import { getCapa, saveCapa } from '@/lib/capa';
-import { batchId } from '@/lib/production-batches';
+import { batchIdParameter } from '@/lib/production-batches';
 
-const idParameter = z.string().regex(/^[1-9]\d*$/).transform(Number).pipe(batchId);
 const bodySchema = z.object({ action: z.string().trim().min(1) });
 const missing = () => Response.json({ error: '해당 배치가 없습니다.' }, { status: 404 });
 const invalidId = () => Response.json({ error: '배치 번호가 올바르지 않습니다.' }, { status: 400 });
 type Context = { params: Promise<{ id: string }> };
 
 export async function GET(_request: Request, { params }: Context) {
-  const id = idParameter.safeParse((await params).id);
+  const id = batchIdParameter.safeParse((await params).id);
   if (!id.success) return invalidId();
   try {
     const record = await getCapa(id.data);
@@ -22,7 +21,7 @@ export async function GET(_request: Request, { params }: Context) {
 }
 
 export async function PUT(request: Request, { params }: Context) {
-  const id = idParameter.safeParse((await params).id);
+  const id = batchIdParameter.safeParse((await params).id);
   if (!id.success) return invalidId();
   const body = bodySchema.safeParse(await request.json().catch(() => null));
   if (!body.success) return Response.json({ error: '조치 내용을 입력해 주세요.' }, { status: 400 });

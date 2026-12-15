@@ -9,4 +9,4 @@
 | CAPA | 문제가 있는 배치에 남기는 조치 내용. 배치당 한 건이며 별도 상태 없음 | `capa` |
 | 공급사 품질 | 배치로 받은 원본 품질 값. 단위 미확인 | `SupplierQuality` (원본), `supplier_quality` (DB) |
 | 납기 지연 | 배치로 받은 원본 지연 값. 단위 미확인 | `DeliveryDelay` (원본), `delivery_delay` (DB) |
-| 공급사 개선 요청 | 배치에 남기는 수정 가능한 요청 한 건. CAPA와 별개 | `supplier_improvement_requests` (예정) |
+| 공급사 개선 요청 | 배치에 남기는 수정 가능한 요청 한 건. CAPA와 별개 | `supplier_improvement_requests` |

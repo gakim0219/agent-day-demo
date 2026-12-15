@@ -57,7 +57,7 @@
 
 ## Q-004 — 공급사 스코어카드 구현 계획 승인 (2026-12-15)
 
-**상태:** 승인 대기. [명세](../specs/002-supplier-scorecard/spec.md) · [계획](../specs/002-supplier-scorecard/plan.md) · [작업 목록](../specs/002-supplier-scorecard/tasks.md)
+**상태:** 승인 완료. [명세](../specs/002-supplier-scorecard/spec.md) · [계획](../specs/002-supplier-scorecard/plan.md) · [작업 목록](../specs/002-supplier-scorecard/tasks.md)
 
 **질문:** 아래 계획대로 공급사 품질·납기 스코어카드를 만들어도 될까요? 이 답으로 화면과 저장 기능을 만들기 시작할지 정합니다.
 
@@ -66,4 +66,6 @@
 | **A (추천) — 계획 승인** | Q-003에서 정한 배치별 표시, 강조 기준, 요청 저장·수정 방식으로 만든다. |
 | **B — 계획 수정** | 바꿀 부분을 알려 주면 계획에 반영하고 다시 승인받는다. |
 
-**요청자 답변:** 대기 중.
+**요청자 답변 (2026-12-15):**
+
+> A (추천) 계획 승인
