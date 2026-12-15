@@ -20,13 +20,13 @@
 ## 서비스 (`compose.yaml`)
 | 서비스 | 이미지 | 포트 | 지금 | 나중에 |
 |---|---|---|---|---|
-| db | postgres:17.12 | 5432 | 시제품 저장소: 제공된 배치 3,240개, CAPA, 공급사 개선 요청, 설비 점검 티켓 | 운영 DB 연결은 범위 밖 |
+| db | postgres:17.12 | 5432 | 시제품 저장소: 제공된 배치 3,240개, CAPA, 공급사 개선 요청, 설비 점검 티켓, 에너지 절감 과제 | 운영 DB 연결은 범위 밖 |
 | api | wiremock/wiremock:3.13.2 | 8080 | 사내 품질 기준 API의 대역 | 사내 API 계약 확인 후 교체 |
 
 ## 환경변수 (`app/.env.example`)
 | 이름 | mock 값 | 뜻 |
 |---|---|---|
-| DATABASE_URL | postgres://app:app@localhost:5432/app | 배치 조회, CAPA·공급사 개선 요청·설비 점검 티켓 저장용 연습 DB 접속 |
+| DATABASE_URL | postgres://app:app@localhost:5432/app | 배치 조회와 배치별 기록 저장용 연습 DB 접속 |
 | API_BASE_URL | http://localhost:8080 | 품질 기준 대역 접속 |
 | READONLY_DATABASE_URL | postgres://app_readonly:app_readonly@localhost:5432/app | 챗봇의 읽기 전용 연습 DB 접속 |
 | GENERATIVE_UI_MODEL | `claude-haiku-5.5` | 챗봇이 질문을 해석하고 답변 화면을 구성하는 모델 |
@@ -45,6 +45,6 @@
 
 같은 Postgres의 전체 배치로 두 지표의 상위 10% 경계를 구한다. 원본 값으로 판정한 뒤 `점검 대상만 보기`를 적용하며, 한 페이지에 20배치를 표시한다. `scripts/demo.sh`는 새 DB와 기존 DB에 `equipment_inspection_tickets` 테이블을 적용한다. 점검 내용은 배치당 한 건만 저장하며 기존 기록은 보존하고 챗봇의 읽기 범위는 늘리지 않는다. 기존 `DATABASE_URL`, 대역, 포트를 그대로 사용한다. [계획](../specs/003-downtime-safety/plan.md)
 
-## 생산단가 vs 에너지 효율 리포트 (계획)
+## 생산단가 vs 에너지 효율 리포트
 
-같은 Postgres의 원본 효율로 하위 10% 경계를 구하고, 그 값 이하인 배치의 생산단가와 효율을 한 페이지에 20개씩 표시한다. `scripts/demo.sh`로 새 DB와 기존 DB에 `energy_saving_tasks` 테이블을 적용할 예정이다. 과제는 배치당 한 건이며 기존 기록, 챗봇 권한, `DATABASE_URL`, 대역, 포트는 그대로 둔다. [계획](../specs/004-energy-efficiency/plan.md)
+같은 Postgres의 원본 효율로 하위 10% 경계를 구하고, 그 값 이하인 배치의 생산단가와 효율을 한 페이지에 20개씩 표시한다. `scripts/demo.sh`는 새 DB와 기존 DB에 `energy_saving_tasks` 테이블을 적용한다. 과제는 대상 배치당 한 건이며 기존 기록, 챗봇 권한, `DATABASE_URL`, 대역, 포트는 그대로 둔다. [계획](../specs/004-energy-efficiency/plan.md)

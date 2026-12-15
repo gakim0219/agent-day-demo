@@ -42,6 +42,7 @@ export default async function HomePage({ searchParams }: {
         <nav aria-label="관련 현황판" className="flex flex-wrap gap-x-4 gap-y-2">
           <Link href="/supplier-scorecard">공급사 품질·납기 스코어카드</Link>
           <Link href="/downtime-safety">설비 다운타임·안전 현황판</Link>
+          <Link href="/energy-efficiency">생산단가 vs 에너지 효율 리포트</Link>
         </nav>
       </header>
       {criteria ? (
