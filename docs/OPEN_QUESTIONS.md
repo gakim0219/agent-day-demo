@@ -22,7 +22,7 @@
 
 ## Q-002 — 시제품 구현 계획 승인 (2026-12-15)
 
-**상태:** 승인 대기. [명세](../specs/001-production-quality/spec.md) · [계획](../specs/001-production-quality/plan.md) · [작업 목록](../specs/001-production-quality/tasks.md)
+**상태:** 승인 완료. [명세](../specs/001-production-quality/spec.md) · [계획](../specs/001-production-quality/plan.md) · [작업 목록](../specs/001-production-quality/tasks.md)
 
 **질문:** 아래 계획대로 시제품을 만들어도 될까요? 이 답으로 합의한 기준과 기능을 화면에 구현하기 시작할지 정합니다.
 
@@ -30,3 +30,7 @@
 |---|---|
 | **A (추천) — 계획 승인** | Q-001에서 정한 기준으로 요약, 위험 배치 목록, CAPA, 챗봇을 만든다. |
 | **B — 계획 수정** | 바꿀 부분을 알려 주면 계획에 반영하고 다시 승인받는다. |
+
+**요청자 답변 (2026-12-15):**
+
+> A (추천) 계획 승인
