@@ -55,8 +55,8 @@ description: 생산 품질 대시보드 구현 작업
 
 ## 7. 통합 및 전달
 
-- [ ] T020 `specs/001-production-quality/quickstart.md`대로 빌드·타입·린트·서비스·행 수·DB 역할·화면 너비와 F-01~F-04를 실제 확인한다.
-- [ ] T021 실제 코드와 실행 방법을 `docs/ARCHITECTURE.md`, `docs/FEATURE_MAP.md`에 반영하고 작업 브랜치의 PR 및 `.scratch/handback.md`로 결과를 전달한다.
+- [X] T020 `specs/001-production-quality/quickstart.md`대로 빌드·타입·린트·서비스·행 수·DB 역할·화면 너비와 F-01~F-04를 실제 확인한다.
+- [X] T021 실제 코드와 실행 방법을 `docs/ARCHITECTURE.md`, `docs/FEATURE_MAP.md`에 반영하고 작업 브랜치의 PR 및 `.scratch/handback.md`로 결과를 전달한다.
 
 ## 선행 관계와 진행 순서
 
