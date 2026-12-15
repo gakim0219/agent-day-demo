@@ -3,6 +3,7 @@ import { z } from 'zod';
 
 export const pageSize = 20;
 export const batchId = z.number().int().positive().max(2_147_483_647);
+export const batchIdParameter = z.string().regex(/^[1-9]\d*$/).transform(Number).pipe(batchId);
 export const batchFilter = z.object({
   riskOnly: z.boolean(),
   id: batchId.nullable(),
