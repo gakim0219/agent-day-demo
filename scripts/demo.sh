@@ -6,7 +6,8 @@ port="$(node -p 'require("./.devcontainer/devcontainer.json").forwardPorts[0]')"
 mkdir -p .scratch
 docker compose up -d --wait
 docker compose exec -T db psql -U app -d app -v ON_ERROR_STOP=1 \
-  -f /docker-entrypoint-initdb.d/003-supplier-improvement-requests.sql
+  -f /docker-entrypoint-initdb.d/003-supplier-improvement-requests.sql \
+  -f /docker-entrypoint-initdb.d/004-equipment-inspection-tickets.sql
 [ -f app/.env ] || cp app/.env.example app/.env
 [ -x node_modules/.bin/next ] || yarn install --frozen-lockfile --non-interactive
 if curl -fs -o /dev/null --max-time 3 "http://localhost:$port"; then

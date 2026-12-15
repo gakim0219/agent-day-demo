@@ -39,7 +39,10 @@ export default async function HomePage({ searchParams }: {
         <Badge variant="outline">제조 품질 · 시제품</Badge>
         <h1 className="text-3xl sm:text-4xl">생산 품질 대시보드</h1>
         <p className="text-sm text-muted-foreground">품질 현황을 확인하고, 문제가 있는 배치에 시정조치(CAPA)를 남기세요.</p>
-        <Link href="/supplier-scorecard">공급사 품질·납기 스코어카드</Link>
+        <nav aria-label="관련 현황판" className="flex flex-wrap gap-x-4 gap-y-2">
+          <Link href="/supplier-scorecard">공급사 품질·납기 스코어카드</Link>
+          <Link href="/downtime-safety">설비 다운타임·안전 현황판</Link>
+        </nav>
       </header>
       {criteria ? (
         <>
