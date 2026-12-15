@@ -1,0 +1,8 @@
+{
+  "request": { "method": "GET", "urlPath": "/quality-criteria" },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "application/json; charset=utf-8" },
+    "bodyFileName": "quality-criteria.json"
+  }
+}

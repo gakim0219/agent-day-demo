@@ -2,7 +2,9 @@
 !.scratch/domain/
 node_modules/
 .next/
-.env
+.env*
+!.env.example
+*.log
 app/next-env.d.ts
 *.tsbuildinfo
 storybook-static/

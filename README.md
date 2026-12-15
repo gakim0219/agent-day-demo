@@ -1,8 +1,7 @@
-# proto-starter
+# 생산 품질 대시보드
 
-proto-kit으로 시제품을 빠르게 만드는 템플릿입니다.
+생산 배치의 품질을 확인하고, 문제가 있는 배치에 시정조치(CAPA)를 남기는 시제품입니다.
 
-- 요청과 함께 줄 맥락 자료(데이터, 스크린샷, 문서): `.scratch/domain/` (AI가 읽고 `docs/`·`data/`에 정리한 뒤 비웁니다)
-- 디자인 라이브러리: `ui/`
-- 앱 뼈대: `app/` (Next.js), mock: `compose.yaml` (Postgres, WireMock)
-- 실행: `bash scripts/demo.sh`
+Codespace에서 `bash scripts/demo.sh`를 실행한 뒤 전달된 포트 `3000`을 엽니다. 불량률은 1,000개당 불량 개수로 표시합니다. 기준은 사내 API의 연습용 대역에서 가져오며, 챗봇은 Codespace의 기존 Copilot 권한을 사용합니다.
+
+[기능 지도](docs/FEATURE_MAP.md) · [구성과 설정](docs/ARCHITECTURE.md) · [검수 방법](specs/001-production-quality/quickstart.md)

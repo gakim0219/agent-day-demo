@@ -1,0 +1,8 @@
+{
+  "batchRisk": { "field": "defectRate", "comparison": "gte", "value": 4.5 },
+  "kpis": [
+    { "id": "averageDefectRate", "name": "평균 불량률", "operation": "average", "field": "defectRate", "unit": "1,000개당 개", "warning": { "comparison": "gte", "value": 4.5 } },
+    { "id": "riskyBatchCount", "name": "위험 배치 수", "operation": "count", "field": "riskyBatches", "unit": "배치", "warning": null },
+    { "id": "totalProductionVolume", "name": "총 생산량", "operation": "sum", "field": "productionVolume", "unit": "개", "warning": null }
+  ]
+}
